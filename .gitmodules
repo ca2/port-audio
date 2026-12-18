@@ -4,5 +4,5 @@
 	branch = main
 [submodule "fluidsynth"]
 	path = fluidsynth
-	url = git@github.com:cpp-port/fluidsynth-legacy.git
+	url = ../../cpp-port/fluidsynth
 	branch = main
